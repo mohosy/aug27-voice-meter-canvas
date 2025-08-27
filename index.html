@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice Meter Canvas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="tag">August 27, 2025 Project</p>
+      <h1>Voice Meter Canvas</h1>
+      <p>Use your microphone to drive live level meters and spectral ribbons.</p>
+    </header>
+
+    <section class="controls">
+      <button id="toggle">Start Mic</button>
+      <label>Smoothing <input id="smooth" type="range" min="0" max="0.95" step="0.01" value="0.78" /></label>
+      <label>Sensitivity <input id="gain" type="range" min="0.5" max="4" step="0.1" value="1.5" /></label>
+      <span id="stats">RMS: 0.000 | Peak: 0.000</span>
+    </section>
+
+    <canvas id="scene" width="1200" height="700" aria-label="voice meter canvas"></canvas>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
